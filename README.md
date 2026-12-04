@@ -23,6 +23,7 @@
 
 <h2 align="center">Selected projects</h2>
 
+- **[BLACKBOX](https://github.com/whateving/BLACKBOX)** — A local forensics tool for investigating AI agent activity.
 - **[Permission Goblin](https://github.com/whateving/MacOS-Permission-Buddy)** — A macOS permission viewer with optional local LLM advice, deterministic checks, and documented model evaluations.
 - **[DNSentinel](https://github.com/whateving/DNSentinel)** — A DNS analysis workbench with behavioral features, explainable rules, and a local investigation dashboard.
 - **[Security Investigations & Projects](https://github.com/whateving/My-Cybersecurity-Projects)** — Cloud and endpoint investigations, AI security exercises, network configurations, and security automation.
